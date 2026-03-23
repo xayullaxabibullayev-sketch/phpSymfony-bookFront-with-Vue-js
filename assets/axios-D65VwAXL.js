@@ -1,0 +1,1 @@
+import{a as t}from"./index-C0Zqfgkc.js";t.interceptors.request.use(e=>(e.headers.Authorization="Bearer "+localStorage.getItem("token"),e.baseURL="http://localhost:8505/api",e.method==="patch"?e.headers["Content-Type"]="application/merge-patch+json":e.headers["Content-Type"]="application/ld+json",e));
